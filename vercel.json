@@ -1,0 +1,2 @@
+{ "rewrites": [ { "source": "/hr", "destination": "/index.html" } ],
+  "functions": { "api/[...path].js": { "includeFiles": "{data,prompts}/**" } } }
